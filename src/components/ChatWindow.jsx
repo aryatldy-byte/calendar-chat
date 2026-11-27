@@ -602,7 +602,7 @@ export default function ChatWindow({ user, monthName, onBack, onLock, onSignOut 
           <div className="mx-auto flex max-w-2xl flex-col">
             <p className="mx-auto mb-3 flex items-center gap-1.5 rounded-full bg-white/85 px-3 py-1 text-center text-[11px] text-slate-600 shadow-sm backdrop-blur dark:bg-[#1f2c34]/90 dark:text-slate-300">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><rect x="4" y="11" width="16" height="10" rx="2" /><path d="M8 11V7a4 4 0 018 0v4" /></svg>
-              Messages leave the chat {Math.round(TTL / 60000)} min after they're seen (the owner keeps a copy) · double-tap to ❤️
+              Messages leave the chat {Math.round(TTL / 60000)} min after they're seen · double-tap to ❤️
             </p>
             {thread.length === 0 && (
               <div className="mx-auto mt-10 flex max-w-xs flex-col items-center gap-2 rounded-2xl bg-white/80 px-6 py-6 text-center shadow-sm backdrop-blur dark:bg-[#1f2c34]/90">
